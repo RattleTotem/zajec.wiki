@@ -1,7 +1,7 @@
 Tule so naše naloge:
 
--[naloga a](https://github.com/RattleTotem/zajec/wiki/4a)
+* [naloga a](https://github.com/RattleTotem/zajec/wiki/4a)
 
--[naloga b](https://github.com/RattleTotem/zajec/wiki/4b)
+* [naloga b](https://github.com/RattleTotem/zajec/wiki/4b)
 
--[naloga c](https://github.com/RattleTotem/zajec/wiki/4c)
+* [naloga c](https://github.com/RattleTotem/zajec/wiki/4c)
