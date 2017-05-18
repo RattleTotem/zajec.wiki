@@ -1,0 +1,1 @@
+V databazo je treba dodati dodatno databazo za izbiro med nakupi oz tako ali tako je treba dodat not za avkcije zj pa me zanima kaj je dejansko potrebno narediti oz kaj je že narejeno ker bi blo fajn da čim prej nardimo++ databaze bomo spreminjali preko sql datoteke tk da si sam vsakič ko se kej spremeni v sql sam zaženeš pa ti posodobi ker je tk napisano 💯 👍 
